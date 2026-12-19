@@ -1,0 +1,515 @@
+[
+  {
+    "id": "h-kb-1",
+    "slot": "kun-boshi",
+    "area": "holat",
+    "title": "Holatni nomlash",
+    "why": "ACT hissiyotni haydamay, borligini qabul qilib kuzatishni psixologik moslashuvchanlikning asosiy jarayonlaridan biri deb hisoblaydi.",
+    "steps": [
+      "Ko'zingni yum yoki bir nuqtaga qara.",
+      "O'zingdan so'ra: hozir tanamda va kayfiyatimda nima bor?",
+      "Bir-ikki so'z bilan ayt, masalan: charchoq, tashvish, tinchlik.",
+      "Uni o'zgartirishga urinmay, 3 nafas shunday tur."
+    ],
+    "minutes": 3,
+    "source": "M02"
+  },
+  {
+    "id": "h-kb-2",
+    "slot": "kun-boshi",
+    "area": "holat",
+    "title": "Uch narsani sezish",
+    "why": "Hozirgi daqiqaga e'tibor qaytarish ACT'da o'tmish va kelajak tashvishiga ilashib qolishga qarshi jarayonlardan biri sanaladi.",
+    "steps": [
+      "Atrofda ko'rgan 3 narsani ayt.",
+      "Eshitgan 3 tovushni ayt.",
+      "Tanangda sezgan 3 narsani ayt: oyoq polda, qo'l stol ustida.",
+      "Shundan keyin bugungi birinchi ishga o't."
+    ],
+    "minutes": 3,
+    "source": "M02"
+  },
+  {
+    "id": "h-kb-3",
+    "slot": "kun-boshi",
+    "area": "holat",
+    "title": "Ikki tushuntirish",
+    "why": "KBT manbasi salbiy tushuntirishni kamroq xavfli ikkinchi tushuntirish bilan yonma-yon qo'yib, hayotda sinab ko'rishni taklif qiladi.",
+    "steps": [
+      "Bugun seni bezovta qilayotgan bitta fikrni yoz.",
+      "A tushuntirish: hammasi yomon bo'ladi.",
+      "B tushuntirish: xavf kamroq va oldingi tajribamga mos, buni o'z so'zing bilan yoz.",
+      "Qaysi biri tajribangga ko'proq mos kelishini yoz va bugun sinab ko'rish uchun kichik tajriba o'yla."
+    ],
+    "minutes": 5,
+    "source": "M01"
+  },
+  {
+    "id": "h-kb-4",
+    "slot": "kun-boshi",
+    "area": "holat",
+    "title": "Tinch nafas",
+    "why": "Hissiyotni boshqarishning yo'nalishlaridan biri javobni sozlash bo'lib, sekin nafas shunga misol bo'lishi mumkin.",
+    "steps": [
+      "Qulay o'tir va yelkani bo'shat.",
+      "Burundan 4 sanoq bilan nafas ol.",
+      "Og'izdan 6 sanoq bilan sekin chiqar.",
+      "Shuni 6 marta takrorla."
+    ],
+    "minutes": 3,
+    "source": "M09"
+  },
+  {
+    "id": "h-io-1",
+    "slot": "ish-ortasi",
+    "area": "holat",
+    "title": "Fikrni fikr deb atash",
+    "why": "Fikrdan ajralish fikrni so'zma-so'z haqiqat emas, aqldagi hodisa deb ko'rishga yordam beradi (ACT).",
+    "steps": [
+      "Bezovta qilayotgan fikrni tanla.",
+      "Oldiga Menda shunday fikr bor: deb qo'sh.",
+      "Bir nafas ol va ishga qayt."
+    ],
+    "minutes": 1,
+    "source": "M02"
+  },
+  {
+    "id": "h-io-2",
+    "slot": "ish-ortasi",
+    "area": "holat",
+    "title": "Ko'zga dam berish",
+    "why": "E'tiborni boshqa tomonga yo'naltirish hissiyotni boshqarishning uch yo'nalishidan biri sifatida sanalgan.",
+    "steps": [
+      "Ekrandan ko'zingni ol.",
+      "Xonadagi uzoqroq bir narsaga 30 soniya qara.",
+      "Yelkani tushir va 3 sekin nafas ol."
+    ],
+    "minutes": 2,
+    "source": "M09"
+  },
+  {
+    "id": "h-io-3",
+    "slot": "ish-ortasi",
+    "area": "holat",
+    "title": "Boshqacha o'qish",
+    "why": "Qayta baholash, ya'ni vaziyat ma'nosini boshqacha o'qish, hissiyotni boshqarish yo'nalishlaridan biri.",
+    "steps": [
+      "Hozirgi qiyin vaziyatni bir gapda ayt.",
+      "O'zingdan so'ra: buni boshqacha o'qish mumkinmi?",
+      "Boshqa bir o'qishni bir gapda yoz."
+    ],
+    "minutes": 3,
+    "source": "M09"
+  },
+  {
+    "id": "h-io-4",
+    "slot": "ish-ortasi",
+    "area": "holat",
+    "title": "Tanani sezish",
+    "why": "ACT hozirgi daqiqa bilan aloqani moslashuvchan e'tibor orqali mustahkamlashni tavsiya etadi.",
+    "steps": [
+      "Oyoqlaring polga tegib turishini sez.",
+      "Qo'llaringning og'irligini sez.",
+      "Uch nafas davomida faqat shuni kuzat."
+    ],
+    "minutes": 2,
+    "source": "M02"
+  },
+  {
+    "id": "h-ky-1",
+    "slot": "kun-yakuni",
+    "area": "holat",
+    "title": "Kunning uch yaxshi lahzasi",
+    "why": "Tadqiqotda kechki minnatdorlik kundaligi bor 28 kunlik dastur stressni kamaytirgan, ammo natijani ehtiyotkorlik bilan o'qish kerak.",
+    "steps": [
+      "Bugun bo'lgan 3 ta yaxshi lahzani yoz, kichik bo'lsa ham.",
+      "Har biri yoniga nima uchun yaxshi bo'lganini bir so'z bilan yoz.",
+      "Daftarni yop va uxlashga tayyorlan."
+    ],
+    "minutes": 4,
+    "source": "M04"
+  },
+  {
+    "id": "h-ky-2",
+    "slot": "kun-yakuni",
+    "area": "holat",
+    "title": "O'zingga do'stdek gapirish",
+    "why": "O'ziga mehr o'zini qattiq hukm qilish o'rniga o'ziga mehribon bo'lishni o'z ichiga oladi.",
+    "steps": [
+      "Bugun o'zingni ayblagan bitta holatni eslab ol.",
+      "Shu holatda do'sting bo'lsa, unga nima deb aytarding?",
+      "Shu gapni o'zingga ayt yoki yoz.",
+      "Bir sekin nafas chiqar."
+    ],
+    "minutes": 4,
+    "source": "M04"
+  },
+  {
+    "id": "h-ky-3",
+    "slot": "kun-yakuni",
+    "area": "holat",
+    "title": "Uxlashdan oldin sekin nafas",
+    "why": "Manbaga ko'ra charchoqda hissiyot ko'proq ustun keladi, shuning uchun uxlashdan oldin tanani sekinlashtirish o'rinli.",
+    "steps": [
+      "Yotishdan oldin 5 daqiqa ajrat.",
+      "Burundan 4 sanoq bilan nafas ol, og'izdan 6 sanoq bilan chiqar.",
+      "Har nafasda yelka va jag'ni bo'shatishga e'tibor ber.",
+      "Telefonni ekrani pastga qilib qo'y."
+    ],
+    "minutes": 5,
+    "source": "M09"
+  },
+  {
+    "id": "h-ky-4",
+    "slot": "kun-yakuni",
+    "area": "holat",
+    "title": "Fikrni tajriba bilan tekshirish",
+    "why": "KBT manbasi salbiy fikrni haqiqiy tajriba bilan solishtirib tekshirishni o'zgarish usullaridan biri deb ko'rsatadi.",
+    "steps": [
+      "Bugun qiynagan bitta fikrni yoz.",
+      "Uning foydasiga 2 ta dalil yoz.",
+      "Qarshisiga 2 ta dalil yoz.",
+      "Dalillarga tayanib, fikrni aniqroq gapga qayta yoz."
+    ],
+    "minutes": 5,
+    "source": "M01"
+  },
+  {
+    "id": "i-kb-1",
+    "slot": "kun-boshi",
+    "area": "ishonch",
+    "title": "Kichik g'alaba rejasi",
+    "why": "O'ziga ishonchning eng kuchli manbasi odamning o'z muvaffaqiyatli tajribasi, shuning uchun bugun uddalanadigan kichik ish tanlanadi.",
+    "steps": [
+      "Bugun albatta uddalaydigan bitta kichik ishni tanla, 5-15 daqiqalik.",
+      "Uni qachon qilishingni belgila.",
+      "Bajarganingdan keyin g'alabalar ro'yxatiga bir qator yoz."
+    ],
+    "minutes": 3,
+    "source": "M03"
+  },
+  {
+    "id": "i-kb-2",
+    "slot": "kun-boshi",
+    "area": "ishonch",
+    "title": "O'xshash odam namunasi",
+    "why": "Tajribasi kam odam uchun o'ziga o'xshash odamning uddalaganini ko'rish o'ziga ishonchning muhim manbasi bo'lishi mumkin.",
+    "steps": [
+      "Qiyin deb hisoblagan sohada o'zingga o'xshash, sendan biroz oldinroq ketgan odamni tanla.",
+      "U qanday boshlagani haqida bitta narsani top: maqola, video yoki suhbat.",
+      "Undan bugun qo'llash mumkin bo'lgan bitta qadamni yoz."
+    ],
+    "minutes": 5,
+    "source": "M03"
+  },
+  {
+    "id": "i-kb-3",
+    "slot": "kun-boshi",
+    "area": "ishonch",
+    "title": "Ishonadigan odamning so'zi",
+    "why": "Ishongan odamning sen uddalaysan deyishi o'ziga ishonchning to'rt manbasidan biri sanaladi.",
+    "steps": [
+      "Qiyin ish oldidan ishonadigan odamingni tanla.",
+      "Unga vazifangni bir gapda ayt.",
+      "Undan sendagi qaysi kuchli tomonni ko'rganini so'ra.",
+      "Eshitganingni yozib qo'y."
+    ],
+    "minutes": 5,
+    "source": "M03"
+  },
+  {
+    "id": "i-kb-4",
+    "slot": "kun-boshi",
+    "area": "ishonch",
+    "title": "Qadriyatga mos qadam",
+    "why": "ACT qadriyatga mos kichik qadamlarni ketma-ket qilishni majburiyatli harakat deb ataydi.",
+    "steps": [
+      "Qadriyatingni bir so'z bilan yoz, masalan: mustaqillik, oila, o'sish.",
+      "Bugun shu qadriyatga mos bitta kichik ish tanla.",
+      "Uni bugungi ish ro'yxatiga qo'sh."
+    ],
+    "minutes": 4,
+    "source": "M02"
+  },
+  {
+    "id": "i-io-1",
+    "slot": "ish-ortasi",
+    "area": "ishonch",
+    "title": "Bajarilgan ishni yozish",
+    "why": "Mahorat tajribasi o'ziga ishonchning eng kuchli manbasi hisoblanadi, shuning uchun bajarilgan ishni qayd etish foydali.",
+    "steps": [
+      "Bugun hozirgacha bajargan bitta ishni ayt.",
+      "Uni g'alabalar ro'yxatiga bir qator qilib yoz."
+    ],
+    "minutes": 1,
+    "source": "M03"
+  },
+  {
+    "id": "i-io-2",
+    "slot": "ish-ortasi",
+    "area": "ishonch",
+    "title": "Qiyinchilik hammada bor",
+    "why": "Umumiy insoniylik, ya'ni qiyinchilik hamma odamda bo'lishini eslash, o'ziga mehrning tarkibiy qismi.",
+    "steps": [
+      "Qiyin yoki xato bo'lgan holatni eslab ol.",
+      "O'zingga ayt: bu insonlarga xos, men yolg'iz emasman.",
+      "Keyingi bitta kichik qadamni tanla."
+    ],
+    "minutes": 2,
+    "source": "M04"
+  },
+  {
+    "id": "i-io-3",
+    "slot": "ish-ortasi",
+    "area": "ishonch",
+    "title": "Oldingi g'alabani eslash",
+    "why": "Oldingi muvaffaqiyatlarni eslash o'ziga ishonchning asosiy manbasi bo'lgan mahorat tajribasiga tayanadi.",
+    "steps": [
+      "Oldin qiyin bo'lib, keyin uddalagan ishingni eslab ol.",
+      "U qanday uddalanganini bir gapda ayt.",
+      "Hozirgi vazifaga shundan bitta usulni qo'lla."
+    ],
+    "minutes": 3,
+    "source": "M03"
+  },
+  {
+    "id": "i-io-4",
+    "slot": "ish-ortasi",
+    "area": "ishonch",
+    "title": "Tanani bo'shatish",
+    "why": "Stress va qo'rquv kabi jismoniy-hissiy holat o'ziga ishonchning to'rt manbasidan biri sifatida sanalgan.",
+    "steps": [
+      "Yelka, jag' va qo'llarni qisib, 3 soniya ushla.",
+      "Birdan bo'shat.",
+      "2 sekin nafas ol."
+    ],
+    "minutes": 1,
+    "source": "M03"
+  },
+  {
+    "id": "i-ky-1",
+    "slot": "kun-yakuni",
+    "area": "ishonch",
+    "title": "Bugungi uchta g'alaba",
+    "why": "Bajarilgan ishlarni yozib borish o'ziga ishonchning kuchli manbasi bo'lgan mahorat tajribasini ko'rinadigan qiladi.",
+    "steps": [
+      "Bugun uddalagan 3 ishni yoz, eng kichigi ham hisob.",
+      "Har biri uchun qanday uddalaganingni bir so'z bilan yoz.",
+      "Eng kichik g'alabani o'zingga maqtov bilan ayt."
+    ],
+    "minutes": 4,
+    "source": "M03"
+  },
+  {
+    "id": "i-ky-2",
+    "slot": "kun-yakuni",
+    "area": "ishonch",
+    "title": "Ertangi birinchi qadam",
+    "why": "Agar-unda reja niyatni aniq vaziyatga bog'lab, uni amalga oshirish ehtimolini oshirishi mumkin.",
+    "steps": [
+      "Ertangi eng muhim bitta ishni tanla.",
+      "Yoz: agar vaqt yoki voqea bo'lsa, unda aniq harakat.",
+      "Rejani ko'rinadigan joyga qo'y."
+    ],
+    "minutes": 4,
+    "source": "M05"
+  },
+  {
+    "id": "i-ky-3",
+    "slot": "kun-yakuni",
+    "area": "ishonch",
+    "title": "O'zimga xat",
+    "why": "O'ziga mehr mashqlari qiyinchilikda o'zingga do'stdek yondashishni o'rgatadi.",
+    "steps": [
+      "Bugungi qiyin lahzani bir gapda yoz.",
+      "Do'sting shu holatda bo'lsa, unga qanday xat yozishingni tasavvur qil.",
+      "Shu gaplarni o'zingga 2-3 jumlada yoz."
+    ],
+    "minutes": 5,
+    "source": "M04"
+  },
+  {
+    "id": "i-ky-4",
+    "slot": "kun-yakuni",
+    "area": "ishonch",
+    "title": "Qadriyat va kun",
+    "why": "Qadriyatlar maqsaddan farq qilib, kun harakatlariga yo'nalish beradi (ACT).",
+    "steps": [
+      "Bugun qaysi harakating qadriyatingga mos edi?",
+      "Bittasini yoz.",
+      "Ertaga shunga o'xshash bitta kichik qadamni o'yla."
+    ],
+    "minutes": 3,
+    "source": "M02"
+  },
+  {
+    "id": "p-kb-1",
+    "slot": "kun-boshi",
+    "area": "pul",
+    "title": "Bugungi bitta pul harakati",
+    "why": "Agar-unda reja aniq vaziyatni aniq harakatga bog'lab, niyatni amalga oshirishni osonlashtirishi mumkin.",
+    "steps": [
+      "Pul topish yoki pul ishini tartibga solish uchun bugungi bitta aniq ishni tanla.",
+      "Yoz: agar vaqt yoki voqea bo'lsa, unda shu ish.",
+      "Rejani ko'rinadigan joyga qo'y."
+    ],
+    "minutes": 4,
+    "source": "M05"
+  },
+  {
+    "id": "p-kb-2",
+    "slot": "kun-boshi",
+    "area": "pul",
+    "title": "Ishni 5 daqiqaga boshlash",
+    "why": "Kechiktirish qiyin hissiyotdan qochish bilan bog'liq bo'lishi mumkin, shuning uchun ishni juda kichik boshlash yordam berishi mumkin.",
+    "steps": [
+      "Kechiktirayotgan ishni tanla.",
+      "Taymerni 5 daqiqaga qo'y.",
+      "Faqat boshlashga harakat qil, 5 daqiqadan keyin to'xtashing ham mumkin.",
+      "Tugagach nima sezganingni yoz."
+    ],
+    "minutes": 5,
+    "source": "M08"
+  },
+  {
+    "id": "p-kb-3",
+    "slot": "kun-boshi",
+    "area": "pul",
+    "title": "Qochayotgan hissiyotni nomlash",
+    "why": "Kechiktirish hissiyotni boshqarish usullariga kirish cheklangan odamlarda ko'proq uchragan.",
+    "steps": [
+      "Kechiktirayotgan ishni tanla.",
+      "Unga qarasang qanday his seziladi: zerikish, qo'rquv yoki shubha?",
+      "Hisni bir so'z bilan yoz.",
+      "Hisni qabul qilib, ishning birinchi 2 daqiqasini bajar."
+    ],
+    "minutes": 4,
+    "source": "M08"
+  },
+  {
+    "id": "p-kb-4",
+    "slot": "kun-boshi",
+    "area": "pul",
+    "title": "Odat uchun belgi tanlash",
+    "why": "Odat bir xil sharoitda takrorlash orqali vaziyat belgisi bilan harakat orasidagi bog'lanish o'rganilishidan shakllanadi.",
+    "steps": [
+      "Pul bilan bog'liq bitta kichik odatni tanla, masalan xarajatni yozish.",
+      "Har kuni bir xil belgini tanla, masalan birinchi choydan keyin.",
+      "Belgi va harakatni bir gapga yoz."
+    ],
+    "minutes": 4,
+    "source": "M06"
+  },
+  {
+    "id": "p-io-1",
+    "slot": "ish-ortasi",
+    "area": "pul",
+    "title": "Xarajatni yozish",
+    "why": "Odat bir xil belgi va bir xil harakat takrorlanishidan shakllanadi, shu sababli kichik yozuvni har kuni bir joyda qilish foydali.",
+    "steps": [
+      "Bugungi birinchi xarajat yoki daromadni Pul ekranida yoki daftaringda yoz.",
+      "Raqam va sababi uchun bir qator yetarli."
+    ],
+    "minutes": 1,
+    "source": "M06"
+  },
+  {
+    "id": "p-io-2",
+    "slot": "ish-ortasi",
+    "area": "pul",
+    "title": "To'xta va qaror qil",
+    "why": "Manbaga ko'ra shoshilish, noaniqlik va charchoqda hissiyot qarorda ko'proq ustun keladi.",
+    "steps": [
+      "Muhim pul qaroridan oldin to'xta.",
+      "3 sekin nafas ol.",
+      "O'zingdan so'ra: hozir shoshilyapmanmi yoki charchaganmanmi?",
+      "Agar shunday bo'lsa, qarorni keyinga qoldirishni o'yla."
+    ],
+    "minutes": 3,
+    "source": "M09"
+  },
+  {
+    "id": "p-io-3",
+    "slot": "ish-ortasi",
+    "area": "pul",
+    "title": "Kechiktirishni sezish",
+    "why": "Kechiktirishni dangasalik deb emas, qiyin hissiyotdan qochish deb ko'rish mumkin, ammo manba faqat bog'liqlikni ko'rsatgan.",
+    "steps": [
+      "Ishdan qochayotganingni sezsang, to'xta.",
+      "O'zingga ayt: bu qiyin his, men uni sezyapman.",
+      "Ishning eng kichik qismini boshla."
+    ],
+    "minutes": 2,
+    "source": "M08"
+  },
+  {
+    "id": "p-io-4",
+    "slot": "ish-ortasi",
+    "area": "pul",
+    "title": "Uzilishdan keyin qaytish",
+    "why": "Manbaga ko'ra o'tkazib yuborilgan takrorlar odat shakllanishini sekinlatishi mumkin, shuning uchun qaytishni osonlashtirish yordam beradi.",
+    "steps": [
+      "Bugungi rejadan nimani o'tkazib yuborganingni ayt.",
+      "Uni hozir eng kichik shaklida bajar, 1-2 daqiqa.",
+      "Qolganini kun yakunida ko'r."
+    ],
+    "minutes": 3,
+    "source": "M06"
+  },
+  {
+    "id": "p-ky-1",
+    "slot": "kun-yakuni",
+    "area": "pul",
+    "title": "Bugungi pul ishi hisobi",
+    "why": "Kichik harakatlarni qayd etish mahorat tajribasini ko'rsatadi, u esa o'ziga ishonchning kuchli manbasi.",
+    "steps": [
+      "Bugun pul topish yoki pul ishini tartibga solish uchun nima qilganingni yoz.",
+      "Qilmagan bo'lsang, sababini hukm qilmay bir gapda yoz.",
+      "Ertangi bitta kichik qadamni tanla."
+    ],
+    "minutes": 4,
+    "source": "M03"
+  },
+  {
+    "id": "p-ky-2",
+    "slot": "kun-yakuni",
+    "area": "pul",
+    "title": "Ertangi pul rejasi",
+    "why": "Agar-unda reja ertangi harakatni aniq vaziyatga bog'laydi.",
+    "steps": [
+      "Ertangi bitta pul ishini tanla.",
+      "Yoz: agar vaqt yoki voqea bo'lsa, unda shu ish.",
+      "Uni kun boshidagi sessiyada ko'rishni belgila."
+    ],
+    "minutes": 4,
+    "source": "M05"
+  },
+  {
+    "id": "p-ky-3",
+    "slot": "kun-yakuni",
+    "area": "pul",
+    "title": "Qadriyat va pul",
+    "why": "ACT qadriyatni maqsaddan farqlaydi, shuning uchun pulga munosabat ham qadriyatga mos qadamlar orqali yo'nalish oladi.",
+    "steps": [
+      "Pul senga qanday hayot uchun kerakligini bir gapda yoz.",
+      "Shu bilan bog'liq qadriyatni ayt, masalan oila yoki erkinlik.",
+      "Shu qadriyatga mos bitta kichik qadamni yoz."
+    ],
+    "minutes": 5,
+    "source": "M02"
+  },
+  {
+    "id": "p-ky-4",
+    "slot": "kun-yakuni",
+    "area": "pul",
+    "title": "Odat zanjiri",
+    "why": "Klassik maslahat (James): yangi odat mustahkamlanguncha istisno qilmaslik, chunki har bir uzilish ancha ishni bekor qiladi.",
+    "steps": [
+      "Bugun kunlik pul ishini bajarganingni belgila.",
+      "Bajarilmagan bo'lsa, ertaga birinchi imkoniyatda qaytishni yoz.",
+      "Zanjirni ko'rinadigan joyda sana."
+    ],
+    "minutes": 3,
+    "source": "M07"
+  }
+]

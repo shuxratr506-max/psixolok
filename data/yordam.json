@@ -1,0 +1,74 @@
+[
+  {
+    "country": "BAA",
+    "name": "Politsiya, shoshilinch xavf",
+    "number": "999",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "BAA",
+    "name": "Tez yordam (ambulance)",
+    "number": "998",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "BAA",
+    "name": "Yong'in xizmati",
+    "number": "997",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "BAA",
+    "name": "Itma'en, ruhiy yordam liniyasi (Dubay, bepul, maxfiy; arab va ingliz tillarida)",
+    "number": "800506",
+    "hours": "Har kuni 09:00 dan 24:00 gacha",
+    "sourceUrl": "https://dubaihealth.ae/w/dubai-health-community-development-authority-and-dubai-health-authority-introduce-the-itma-en-service-to-support-mental-wellbeing-and-quality-of-life-in-dubai",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "BAA",
+    "name": "800-HOPE, ruhiy yordam (qo'ng'iroq yoki WhatsApp; arab va ingliz tillarida)",
+    "number": "800 4673",
+    "hours": "Manbalarda soat har xil: qo'ng'iroq oldidan tekshiring",
+    "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/handling-the-covid-19-outbreak/maintaining-mental-health-in-times-of-covid19",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "O'zbekiston",
+    "name": "Yagona shoshilinch raqam (politsiya, tez yordam, yong'in)",
+    "number": "112",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://kun.uz/en/news/2025/03/25/uzbekistans-unified-112-emergency-system-now-fully-operational-nationwide",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "O'zbekiston",
+    "name": "Tez yordam",
+    "number": "103",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "O'zbekiston",
+    "name": "Politsiya",
+    "number": "102",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "country": "O'zbekiston",
+    "name": "Yong'in xizmati",
+    "number": "101",
+    "hours": "Soati manbada ko'rsatilmagan",
+    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+    "checkedOn": "2026-12-18"
+  }
+]
